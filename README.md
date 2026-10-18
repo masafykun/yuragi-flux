@@ -3,7 +3,7 @@
 触って遊べるジェネラティブ・パーティクルのアートサイト。3つのモードをマウス／タッチで操作できる。
 Vite + Vanilla JS + Canvas で実装（依存は `simplex-noise` のみ、JSは約3KB gzip）。
 
-🔗 **デモ: https://flux.1qaz.jp**
+🔗 **デモ: https://masafykun.github.io/yuragi-flux/**
 
 ![constellation](docs/constellation.png)
 ![morph](docs/morph.png)
